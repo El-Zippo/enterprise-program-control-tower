@@ -4,19 +4,19 @@
 
 ### *Engineering the Enterprise Program Control Tower Portfolio*
 
-> \*\*This roadmap defines the development strategy, execution phases, architecture, and success criteria for building the Enterprise Program Control Tower repository.\*\*
+> **This roadmap defines the development strategy, execution phases, architecture, and success criteria for building the Enterprise Program Control Tower repository.**
 
 <br>
 
-!\[Repository](https://img.shields.io/badge/Repository-Enterprise%20PMO-blue?style=for-the-badge)
-!\[Portfolio](https://img.shields.io/badge/Portfolio-Flagship-orange?style=for-the-badge)
-!\[Methodology](https://img.shields.io/badge/Methodology-Iterative-success?style=for-the-badge)
-!\[Documentation](https://img.shields.io/badge/Documentation-Markdown-black?style=for-the-badge)
+![Repository](https://img.shields.io/badge/Repository-Enterprise%20PMO-blue?style=for-the-badge)
+![Portfolio](https://img.shields.io/badge/Portfolio-Flagship-orange?style=for-the-badge)
+![Methodology](https://img.shields.io/badge/Methodology-Iterative-success?style=for-the-badge)
+![Documentation](https://img.shields.io/badge/Documentation-Markdown-black?style=for-the-badge)
 
-!\[Status](https://img.shields.io/badge/Status-In%20Progress-success?style=flat-square)
-!\[Version](https://img.shields.io/badge/Version-v1.0-blue?style=flat-square)
-!\[Repository](https://img.shields.io/badge/Repository-Active-brightgreen?style=flat-square)
-!\[PMO](https://img.shields.io/badge/Focus-Enterprise%20PMO-purple?style=flat-square)
+![Status](https://img.shields.io/badge/Status-In%20Progress-success?style=flat-square)
+![Version](https://img.shields.io/badge/Version-v1.0-blue?style=flat-square)
+![Repository](https://img.shields.io/badge/Repository-Active-brightgreen?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Enterprise%20PMO-purple?style=flat-square)
 
 </div>
 
