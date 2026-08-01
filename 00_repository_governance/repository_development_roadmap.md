@@ -4,258 +4,242 @@
 
 ### *Engineering the Enterprise Program Control Tower Portfolio*
 
-> **This roadmap defines the development strategy, execution phases, architecture, and success criteria for building the Enterprise Program Control Tower repository.**
+> **This roadmap defines the development strategy, execution phases, architecture, and success criteria for building the Enterprise Program Control Tower portfolio.**
 
-<br>
+---
 
-![Repository](https://img.shields.io/badge/Repository-Enterprise%20PMO-blue?style=for-the-badge)
-![Portfolio](https://img.shields.io/badge/Portfolio-Flagship-orange?style=for-the-badge)
-![Methodology](https://img.shields.io/badge/Methodology-Iterative-success?style=for-the-badge)
-![Documentation](https://img.shields.io/badge/Documentation-Markdown-black?style=for-the-badge)
+### 🏦 Enterprise PMO Portfolio • 📊 Data-Driven • 🧭 Governance First • 🚀 Iterative Delivery
 
-![Status](https://img.shields.io/badge/Status-In%20Progress-success?style=flat-square)
-![Version](https://img.shields.io/badge/Version-v1.0-blue?style=flat-square)
-![Repository](https://img.shields.io/badge/Repository-Active-brightgreen?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Enterprise%20PMO-purple?style=flat-square)
+| Repository Type | Enterprise PMO Portfolio |
+|-----------------|--------------------------|
+| Methodology | Iterative Development |
+| Industry | Banking & Financial Services |
+| Delivery Style | Documentation → Data → Dashboards |
+| Current Status | 🚧 In Development |
 
 </div>
 
-\---
+---
 
 # 📖 Purpose
 
-The Enterprise Program Control Tower repository is being developed as a **professional Program Management portfolio** demonstrating enterprise governance practices used to successfully deliver large-scale business transformation programs.
+This repository is being engineered as a flagship **Enterprise Program Management** portfolio demonstrating how a Program Management Office (PMO) governs a complex Core Banking Modernization Program.
 
-Unlike traditional PMP template repositories, this portfolio is designed to simulate the governance of an enterprise Core Banking Modernization Program through realistic documentation, synthetic datasets, executive dashboards, and integrated reporting.
+Unlike traditional project management repositories that focus on templates, this repository is built around a realistic enterprise transformation supported by consistent governance, structured data, executive reporting, and interconnected documentation.
 
-This roadmap defines how the repository itself will be engineered.
+Every artifact in the repository will trace back to a single source of truth.
 
-\---
+---
 
 # 🎯 Repository Vision
 
-Build a flagship GitHub repository that demonstrates enterprise-level capabilities in:
+Create a portfolio that demonstrates enterprise capabilities in:
 
-* 🏦 Program Management
-* 🧭 PMO Governance
-* 📊 Executive Reporting
-* 🔗 Dependency Management
-* 💰 Financial Governance
-* ⚠️ Enterprise Risk Management
-* 👥 Resource Planning
-* 📈 Benefits Realization
-* 📦 Portfolio Management
-* 📚 Professional Documentation
+- 🏦 Program Management
+- 🧭 PMO Governance
+- 📊 Executive Reporting
+- 💰 Financial Governance
+- 🔗 Dependency Management
+- ⚠️ Risk Management
+- 👥 Resource Planning
+- 📈 Benefits Realization
+- 📦 Portfolio Management
+- 🗄️ Data-Driven Decision Making
 
-\---
+---
 
-# 🏛️ Guiding Principles
+# 🏛️ Repository Architecture
 
-The repository will follow five core principles.
+The repository will be developed in layered stages.
 
-## 📌 1. Enterprise First
+```text
+Repository
 
-Every document should resemble an artifact produced by an Enterprise PMO rather than a classroom exercise.
+        │
 
-\---
+        ▼
 
-## 📌 2. Data Driven
+Enterprise Program Blueprint
 
-Documentation must be supported by realistic synthetic data wherever practical.
+        │
 
-Every dashboard, report, and executive summary should derive from structured datasets.
+        ▼
 
-\---
+Enterprise Documentation
 
-## 📌 3. Integrated
+        │
 
-Every component of the repository must connect logically.
+        ▼
 
-Projects
+Control Tower Data Model
 
-↓
+        │
 
-Milestones
+        ▼
 
-↓
+Synthetic Enterprise Data
 
-Resources
+        │
 
-↓
+        ▼
 
-Financials
+Executive Dashboards
 
-↓
+        │
 
-Dashboards
+        ▼
 
-↓
+Portfolio Showcase
+```
 
-Executive Reporting
+Each layer depends on the successful completion of the previous layer.
 
-\---
+---
 
-## 📌 4. Realistic
+# 🏛️ Phase 0 — Enterprise Program Blueprint
 
-The repository should reflect real-world transformation challenges.
+## 🎯 Objective
+
+Define the fictional enterprise transformation before producing any supporting documentation.
+
+This becomes the single source of truth for the entire repository.
+
+---
+
+## Deliverables
+
+- 🏦 Bank Profile
+- 🌍 Business Context
+- 🎯 Transformation Vision
+- 📦 Five Strategic Projects
+- 👥 Programme Organisation
+- 💰 Financial Baseline
+- 📅 Enterprise Timeline
+- 🧭 Governance Model
+- 📊 Success Metrics
+- 🗄️ Business Entity Model
+
+---
+
+## Outcome
+
+Every subsequent document references the Blueprint.
+
+Nothing is invented independently.
+
+---
+
+# 📖 Phase 1 — Enterprise Program Definition
+
+## 🎯 Objective
+
+Develop enterprise documentation using the approved Blueprint.
+
+---
+
+## Deliverables
+
+- 📖 Program Charter
+- 💼 Business Case
+- 🧭 Governance Framework
+- 🏢 PMO Operating Model
+- 👥 Organization Structure
+- 🤝 RACI Matrix
+- 📣 Communications Strategy
+- ⚠️ Risk Management Strategy
+
+---
+
+## Outcome
+
+The transformation is fully documented from a governance perspective.
+
+---
+
+# 🗄️ Phase 2 — Control Tower Data Model
+
+## 🎯 Objective
+
+Design the logical enterprise data model.
+
+No synthetic data will be generated until the model is complete.
+
+---
+
+## Principles
+
+- Model before Data
+- Relationships before Records
+- Business Rules before Dashboards
+
+---
+
+## Planned Datasets
+
+| Dataset | Purpose |
+|----------|----------|
+| 🏦 Projects | Master Project Register |
+| 🧱 Workstreams | Delivery Structure |
+| 📅 Milestones | Integrated Master Schedule |
+| ✅ Tasks | Execution Tracking |
+| 👥 Resources | Capacity Planning |
+| 💰 Financials | Budget & Forecast |
+| ⚠️ RAID | Governance |
+| 🔄 Change Requests | Scope Management |
+| 📋 Steering Decisions | Executive Governance |
+| 📈 Benefits | Benefits Realization |
+| 🤝 Vendors | Vendor Management |
+| 🧪 Testing | SIT & UAT Progress |
+
+---
+
+# 🧬 Phase 3 — Synthetic Enterprise Data
+
+## 🎯 Objective
+
+Generate realistic datasets that support executive reporting.
+
+---
+
+## Data Principles
+
+The data should simulate real enterprise conditions.
 
 Examples include:
 
-* Schedule slippage
-* Budget variance
-* Open risks
-* Vendor delays
-* Resource constraints
-* Executive decisions
-* Change requests
-
-Perfect projects do not exist.
-
-\---
-
-## 📌 5. Reusable
-
-The architecture should allow future transformation programs to be added without redesigning the repository.
-
-\---
-
-# 🚀 Repository Development Strategy
-
-The repository will be developed through four sequential phases.
-
-Each phase builds upon the previous phase.
-
-Skipping phases introduces unnecessary rework and inconsistency.
-
-\---
-
-# 🧱 Phase 1 — Enterprise Documentation
-
-## 🎯 Objective
-
-Establish the governance foundation for the transformation program.
-
-### Deliverables
-
-* ✅ README
-* 📖 Program Charter
-* 💼 Business Case
-* 🧭 Governance Framework
-* 🛣️ Program Roadmap
-* 👥 Organization Structure
-* 🤝 RACI Matrix
-
-### Outcome
-
-A complete governance framework describing the enterprise transformation.
-
-\---
-
-# 🧩 Phase 2 — Data Model Design
-
-## 🎯 Objective
-
-Design the logical data model before generating synthetic data.
-
-### Principle
-
-> \*\*Model first. Generate later.\*\*
-
-The repository will define:
-
-* Master datasets
-* Relationships
-* Primary Keys
-* Foreign Keys
-* Business Rules
-* Reporting Dimensions
-
-before any rows of synthetic data are created.
-
-\---
-
-## 📊 Planned Datasets
-
-|Dataset|Purpose|
-|-|-|
-|🏦 Projects|Project Master|
-|🧱 Workstreams|Delivery Structure|
-|📅 Milestones|Integrated Master Schedule|
-|✅ Tasks|Project Execution|
-|⚠️ RAID Register|Governance|
-|💰 Budget|Financial Tracking|
-|👥 Resources|Resource Planning|
-|🔄 Change Requests|Scope Governance|
-|📋 Steering Decisions|Executive Governance|
-|📈 Benefits|Benefits Realization|
-|🤝 Vendors|Vendor Management|
-|🧪 Testing|SIT / UAT Progress|
-
-\---
-
-# 🧬 Phase 3 — Synthetic Data Generation
-
-## 🎯 Objective
-
-Populate the repository with realistic enterprise datasets.
-
-The synthetic data will simulate a live enterprise transformation.
-
-### Expected Data Volumes
-
-|Dataset|Estimated Rows|
-|-|-:|
-|🏦 Projects|5|
-|🧱 Workstreams|25|
-|📅 Milestones|120|
-|✅ Tasks|700|
-|⚠️ RAID Register|200|
-|👥 Resources|140|
-|💰 Budget|120|
-|🔄 Change Requests|75|
-|📈 Benefits|20|
-|🤝 Vendors|15|
-|🧪 Testing|500|
-
-\---
-
-## 📌 Data Quality Principles
-
-Synthetic data should be believable.
-
-Examples include:
-
-* 🟡 Projects running behind schedule
-* 🔴 Critical risks
-* 🟠 Budget overruns
-* 🟢 Successful milestones
-* 🔵 Executive approvals
-* 🟣 Resource conflicts
+- 🟢 Successful milestones
+- 🟡 Schedule delays
+- 🟠 Budget variances
+- 🔴 High-priority risks
+- 🟣 Resource conflicts
+- 🔵 Executive decisions
 
 The objective is realism rather than perfection.
 
-\---
+---
 
 # 📊 Phase 4 — Executive Reporting
 
 ## 🎯 Objective
 
-Transform structured datasets into executive reporting.
+Transform repository datasets into executive reporting.
 
-### Planned Dashboards
+---
 
-* 📈 Executive Dashboard
-* 💰 Financial Dashboard
-* ⚠️ RAID Dashboard
-* 📅 Milestone Dashboard
-* 👥 Resource Dashboard
-* 📦 Portfolio Dashboard
-* 📊 Benefits Dashboard
-* 🧭 PMO Dashboard
+## Planned Dashboards
 
-\---
+- 📈 Executive Dashboard
+- 💰 Financial Dashboard
+- 📅 Milestone Dashboard
+- ⚠️ RAID Dashboard
+- 👥 Resource Dashboard
+- 📦 Portfolio Dashboard
+- 📊 Benefits Dashboard
+- 🧭 PMO Dashboard
 
-# 🗂️ Planned Data Architecture
+---
+
+# 📁 Planned Data Architecture
 
 ```text
 data/
@@ -273,8 +257,8 @@ data/
 │
 ├── governance/
 │   ├── raid.csv
-│   ├── change\_requests.csv
-│   └── steering\_decisions.csv
+│   ├── change_requests.csv
+│   └── steering_decisions.csv
 │
 ├── finance/
 │   ├── budget.csv
@@ -282,100 +266,61 @@ data/
 │   └── actuals.csv
 │
 ├── quality/
-│   ├── sit\_progress.csv
-│   ├── uat\_progress.csv
+│   ├── sit_progress.csv
+│   ├── uat_progress.csv
 │   └── defects.csv
 │
 └── benefits/
     └── benefits.csv
 ```
 
-\---
-
-# 🔗 Repository Data Model
-
-```text
-Program
-│
-├── Projects
-│
-├── Workstreams
-│
-├── Milestones
-│
-├── Tasks
-│
-├── Resources
-│
-├── Financials
-│
-├── RAID Register
-│
-├── Change Requests
-│
-├── Benefits
-│
-└── Executive Dashboards
-```
-
-\---
-
-# 📦 Repository Deliverables
-
-At completion, the repository is expected to include:
-
-|Deliverable|Target|
-|-|-|
-|📄 Enterprise Documents|30+|
-|📊 Dashboards|15+|
-|📈 Mermaid Diagrams|20+|
-|🗂️ Synthetic Datasets|12+|
-|📋 Executive Reports|10+|
-|🏦 Program Portfolio|1|
-|📦 Strategic Projects|5|
-
-\---
+---
 
 # 🏁 Definition of Done
 
 The repository will be considered complete when:
 
-* ✅ Enterprise governance documentation is complete
-* ✅ All five projects are fully documented
-* ✅ Synthetic datasets are internally consistent
-* ✅ Dashboards are powered by repository data
-* ✅ Cross-project dependencies are traceable
-* ✅ Financial reporting is operational
-* ✅ RAID governance is complete
-* ✅ Executive reporting reflects live program status
-* ✅ Repository structure is production-ready
+- ✅ Enterprise Program Blueprint is complete
+- ✅ Enterprise documentation is internally consistent
+- ✅ All five projects are fully documented
+- ✅ Data model is finalized
+- ✅ Synthetic datasets are relational and validated
+- ✅ Dashboards are powered entirely by repository data
+- ✅ Cross-project dependencies are traceable
+- ✅ Executive reporting reflects live program status
+- ✅ Repository is production-ready
 
-\---
+---
 
 # 📅 Current Progress
 
-|Phase|Status|
-|-|-|
-|🧱 Phase 1 — Documentation|🟢 In Progress|
-|🧩 Phase 2 — Data Model|⚪ Planned|
-|🧬 Phase 3 — Synthetic Data|⚪ Planned|
-|📊 Phase 4 — Dashboards|⚪ Planned|
+| Phase | Status |
+|---------|--------|
+| 🏛️ Phase 0 — Enterprise Program Blueprint | 🟡 Next |
+| 📖 Phase 1 — Enterprise Program Definition | ⚪ Pending |
+| 🗄️ Phase 2 — Control Tower Data Model | ⚪ Pending |
+| 🧬 Phase 3 — Synthetic Enterprise Data | ⚪ Pending |
+| 📊 Phase 4 — Executive Reporting | ⚪ Pending |
 
-\---
+---
 
 # 🌟 Success Criteria
 
-This repository succeeds when it demonstrates how an Enterprise PMO governs a complex transformation program through structured planning, integrated governance, realistic datasets, executive reporting, and data-driven decision-making.
+The repository succeeds when it demonstrates how an Enterprise PMO governs a complex business transformation through structured planning, integrated governance, realistic datasets, executive reporting, and data-driven decision making.
 
-The completed portfolio should resemble a professional consulting engagement rather than a collection of project management templates.
+The completed repository should resemble the deliverables produced by an enterprise transformation office or consulting engagement rather than a collection of standalone project management templates.
 
-\---
+---
 
 <div align="center">
 
-### 🚀 Building an Enterprise Program Management Portfolio — One Deliverable at a Time
+## 🚀 Repository Philosophy
 
-*"Governance enables execution. Data enables governance. Decisions drive transformation."*
+### **Business defines the Program.**
+### **The Program defines the Data.**
+### **The Data drives the Dashboards.**
+### **The Dashboards enable Executive Decisions.**
+
+*One Source of Truth. One Enterprise Program. One Control Tower.*
 
 </div>
-
